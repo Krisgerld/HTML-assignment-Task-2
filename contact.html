@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contact</title>
+    </head>
+    <body>
+        <!--This is my Contact Page-->
+        <header>
+            <h1>Contact Me</h1>
+            <h2>You can alway reach me</h2>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <hr>
+
+        <main>
+            <section id="contact-info">
+                <h2>Contact Information</h2>
+                <p>Fill in the form below to get in touch with me</p>
+                
+                <!--Form Details-->
+                <br>
+                <form action="submit.html" method="post">
+                    <div>
+                        <label>Full Name:</label>
+                        <br>
+                        <input type="text" name="fullname" placeholder="Enter your full name" required>
+                    </div>
+                    <br>
+                    <div>
+                        <label>Email Address:</label>
+                        <br>
+                        <input type="email" name="email" placeholder="Enter your email address" required>
+                    </div>
+                    <br>
+                    <div>
+                        <label>Password:</label>
+                        <br>
+                        <input type="password" name="password" placeholder="Enter your password" required>
+                    </div>
+                    <br>
+                    <div>
+                        <label>Gender:</label>
+                        <br>
+                        <input type="radio" name="gender" value="male">
+                        <label>Male</label>
+                        <input type="radio" name="gender" value="female">
+                        <label>Female</label>
+                    </div>
+                    <br>
+                    <div>
+                        <label>Hobbies (select as many as possible):</label>
+                        <br>
+                        <input type="checkbox" name="hobbies" value="reading">
+                        <label>Reading</label>
+                        <input type="checkbox" name="hobbies" value="watching football">
+                        <label>Watching football</label>
+                        <input type="checkbox" name="hobbies" value="listening to music">
+                        <label>Listening to Music</label>
+                        <input type="checkbox" name="hobbies" value="coding">
+                        <label>Coding</label>
+                        <input type="checkbox" name="hobbies" value="Hanging out with friends">
+                        <label>Hanging out with friends</label>
+                    </div>
+                    <br>
+                    <div>
+                        <label>Country:</label>
+                        <br>
+                        <select name="country" required>
+                            <option value="">Select your country</option>
+                            <option value="usa">United States</option>
+                            <option value="uk">United Kingdom</option>
+                            <option value="canada">Canada</option>
+                            <option value="nigeria">Nigeria</option>
+                        </select>
+                    </div>
+                    <br>
+                    <div>
+                        <label>Your Message:</label>
+                        <br>
+                        <textarea name="message" placeholder="Enter your message here" rows="6" cols="50" required></textarea>
+                    </div>
+                    <br>
+                    <div>
+                        <input type="submit" value="Submit">
+                    </div>
+                </form>
+            </section>
+        </main>
+
+        <hr>
+        <footer>
+            <p>&copy; 2026 Chibueze Ibodinma. HTML II assignment. All rights reserved.</p>
+            <p>
+                <a href="index.html">Home</a> |
+                <a href="contact.html">Contact</a>
+            </p>
+        </footer>
+    </body>
+</html>
